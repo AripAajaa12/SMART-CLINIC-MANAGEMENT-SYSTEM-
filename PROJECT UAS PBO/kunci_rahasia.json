@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sixth-foundry-481119-k0",
+  "private_key_id": "417cc4e7e6d6b347ee4735dbd7cb0c2e457b6e1f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCvU4xEGBUQFnMy\nu98dcoVX6PYIYY02TnN1j4Et4v+QJ9Eg7TY52VWswIQCpHbi1W3CClbFlL4r+qpg\ntDUJueDOhMA1ox/aSHLZNbaagm8ZdnMs662kd30OdFWF/Yd9kcuAkKJFdbWDaLSe\nSinHuEaQInFBAA7h2cEedpQD8LiHv3wVdjCRBTowt5Flhj91PQtInA/+/Oiwu5U6\nAwSdN1wZpb90WI+zVMg8QM7hvg2Xh9SJbyzxRwNJ+H0/x11Ku55IsmjeXKHQrqoG\nAXi4qhhkayBqLgqepOW5/gPqQwMzTfecaTeReET23jJrmHWg9aNS4eZKIMejKzh3\n29oA97yHAgMBAAECggEAAq5gce0YAYoQFu2HcTUaN/f8GMbjY9B51g734Tw9qQx6\ne60pKSwurGairBYbhDDHRvUzK6JtxIMD/t4oMU7iWE0dDwWfNFbgP0R1O5e+yK13\nLHrRIu828IA2rQmqxIyFfHngtZL1dryZewbnwA045JdLSptPJITIGdPP3738nXnu\naoefT8NbHDqpAHheZjOnY4G2kMs5FWt1JU6VJh3D99IkscjhWS29QEI1VCONCYCf\n975mlKHoFMmweF8OE39cYoV+dRN2fZJdjmQNkyWMSqP3iO/7tCpaBSGYO7UNvrqS\nltCAw5SUxpq9xrE8ALSx89ptNk7ivPn3952lcoDsQQKBgQDhiiHmPKCUETyxh26e\nrhNfRqnL547kPOOvFUzHTszLd4bLTsITLNkF6dn5uqyXKnA+VbbwY4frV9x7Q264\njAGlufM5FYAG//j61b03avw5LvCJVm9OTh/TEHNyyG0WZdvqx+Pagv/bq6DucCV1\n86xgvb9WUju8h6VOCghf9D9S4QKBgQDHAVRrct0UT0spE7pAHJYRuqeEOzjlco+q\nsADxYATFEctwjN6S1TwL3XZdMBVkvkA5lds/f9b3Z/HzZkAYsWNGlXD2d2BofGuK\n5seDJ3/WYxz9cQu+/1sDIpqqhUrovOIjOHX3rCmUg8Thnk1Wzl6rpddb/oh/eeAN\nw0XfaE3kZwKBgDnTc7uXQciU3s3Znngaw6bC9FfuR8mm/u1t9aCISKPGQo4v5DyM\nXBxTB+sqfIPJgrvIuD3MFxY1Ebec4293nhiCo6S4KXoh+RE+6eOij4aNzWg4/BLE\nnw47go4kayu58/evRnFI8xa8W2em40PptQGcxMj6DozY7n4ivmDzu6ShAoGBAKnm\naLyThEwipnibbxftT/Iy+XHbXegGtsFzIlrxLyFQ3+9nVV7mzi0TFkrZEmrAQvTn\nDBhafJ0dEWRMl8x9JdTNIXRK1vRdxTMBdLR0tJ/EXqvCJ9UZDgrPMF0FD79EA40u\nVwjs41L4bM5y6HSEHC9Pl13jIYYz9yXI4Y6q7lVhAoGAVSX+EFpG3og9OaJdhQxt\njsmZ9DoNdcprSFwGG2iy4Y+nBVz/T7piPfNHukXJi6OLBeNJxd393VQbcnLuqGCh\ndGy/QPm2QvP1TZGqsWPcIPA8te+YgZpRyVqzmR+bJlDVPped4h9FyJ2tIa5jm9Om\nYxA+YT1ET+sOPm1VVNjmtaQ=\n-----END PRIVATE KEY-----\n",
+  "client_email": "klinikpbo@sixth-foundry-481119-k0.iam.gserviceaccount.com",
+  "client_id": "102696722441443989818",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/klinikpbo%40sixth-foundry-481119-k0.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
